@@ -1,0 +1,9 @@
+[package]
+name = "meteora_parser"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+solana-program = "1.18.15"
+borsh = "0.9.3"
+thiserror = "1.0"
